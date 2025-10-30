@@ -1,0 +1,17 @@
+ 
+ {
+ "string1" : "sriram",
+ "sliderValue" : "95",
+ "formsubmit" : {
+  "name":        "Alice",
+  "email":       "alice@example.com",
+  "password":    "Password123",
+  "company":     "Acme Corp",
+  "website":     "www.acme.com",
+  "city": "Metropolis",   
+  "address1": "123 Main St",
+  "address2": "Suite 400",
+  "state": "NY",
+  "zip": "10001"
+}
+ }
