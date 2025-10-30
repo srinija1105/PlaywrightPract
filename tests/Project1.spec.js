@@ -26,7 +26,7 @@ test('DagandDropSlider',async({page}) =>
     {
     const DragandDropSlider = new DagandDropSlider(page);
     const Capturedvalue = await DragandDropSlider.DragandDrop(dataset.sliderValue);
-    console.log("Slider Value to be selected iss: " + dataset.sliderValue)
+    console.log("Slider Value to be selected : " + dataset.sliderValue)
     console.log("Captured Value is: " + Capturedvalue)
     expect (await page.locator("#rangeSuccess").textContent()).toBe(dataset.sliderValue);
     
@@ -69,7 +69,7 @@ test('frames',async({page,context}) =>
           })
         
 
-test.only("excel validation",async({page}) =>
+test("excel validation",async({page}) =>
           {
             const Exceljs = require("exceljs");
             const workbook = new Exceljs.Workbook();
