@@ -19,14 +19,14 @@ const match = dataset.string1===Result;
 if (match == true  )
 {console.log("Both entered and displayed are same" )}
 else
-{console.log("not matched");
+{console.log("not matcheddd");
 }
 })
 test('DagandDropSlider',async({page}) =>
     {
     const DragandDropSlider = new DagandDropSlider(page);
     const Capturedvalue = await DragandDropSlider.DragandDrop(dataset.sliderValue);
-    console.log("Slider Value to be selected is: " + dataset.sliderValue)
+    console.log("Slider Value to be selected iss: " + dataset.sliderValue)
     console.log("Captured Value is: " + Capturedvalue)
     expect (await page.locator("#rangeSuccess").textContent()).toBe(dataset.sliderValue);
     
@@ -35,11 +35,11 @@ test('Inputformsubmit',async({page}) =>
     {
     const inputformsubmit = new Inputformsubmit(page);
     const successmessage = await inputformsubmit.InputForm(dataset.formsubmit);
-    console.log("Success Message after form submission: " + "'" + successmessage + "'");
+    console.log("Success Message after form submission is : " + "'" + successmessage + "'");
     expect (successmessage).toContain("Thanks for contacting us, we will get back to you shortly.");    
     })  
 
-    test('Alertpopup',async({page}) => 
+test('Alertpopup',async({page}) => 
       {
         await page.getByRole("link",{name:'Javascript Alerts'}).click();
         await page.pause();
@@ -49,14 +49,14 @@ test('Inputformsubmit',async({page}) =>
           //const ss = page.screenshot({path:'./Screenshots/Alertpopup.png',fullPage:true});
           
           await console.log("Alert message is: " + dialog.message());
-          await dialog.accept("Playwright Automation" );
+          await dialog.accept("Playwright Automation testing" );
           
         });
          await page.getByRole('button',{name:'Click Me'}).nth(2).click();
          
         
         })
-        test('frames',async({page,context}) =>
+test('frames',async({page,context}) =>
           {
             await page.goto("https://www.lambdatest.com/selenium-playground/iframe-demo");
             await page.pause();
@@ -65,11 +65,11 @@ test('Inputformsubmit',async({page}) =>
             await framepage.getByRole('button', { name: '𝐔' }).click();
             await framepage.getByText('Your content.').fill("This is iframe testing using Playwright");
             const TextEneterd = await framepage.locator(".rsw-ce").textContent();
-            console.log("Text entered in iframe is: " + TextEneterd);
+            console.log("Text entered in iframe is: " + TextEneterdin);
           })
         
 
-        test.only("excel validation",async({page}) =>
+test.only("excel validation",async({page}) =>
           {
             const Exceljs = require("exceljs");
             const workbook = new Exceljs.Workbook();
@@ -83,7 +83,7 @@ test('Inputformsubmit',async({page}) =>
             console.log("Row Number: " + rownumber);
               row.eachCell((cell,cellnumber) =>
               {
-                console.log( cell.value);
+                console.log( "Cellvalue" + cell.value);
               })
             }); 
 
